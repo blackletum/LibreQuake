@@ -12,14 +12,14 @@ echo r_waterwarp 0 >> render-levelshots.cfg
 echo gl_cshiftpercent 0 >> render-levelshots.cfg
 echo scr_conspeed 0 >> render-levelshots.cfg
 echo gl_texture_anisotropy 16 >> render-levelshots.cfg
-echo gl_texturemode GL_NEAREST_MIPMAP_LINEAR >> render-levelshots.cfg
+echo gl_texturemode gl_nearest_mipmap_linear >> render-levelshots.cfg
 echo vid_fsaa 8 >> render-levelshots.cfg
 echo vid_fsaamode 1 >> render-levelshots.cfg
 echo vid_borderless 0 >> render-levelshots.cfg
 echo vid_desktopfullscreen 0 >> render-levelshots.cfg
 echo vid_width 1600 >> render-levelshots.cfg
 echo vid_height 1200 >> render-levelshots.cfg
-echo vid_refreshrate 60 >> render-levelshots.cfg
+echo vid_refreshrate 120 >> render-levelshots.cfg
 echo vid_restart >> render-levelshots.cfg
 
 cat ./output/levels.txt >> render-levelshots.cfg
