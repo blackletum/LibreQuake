@@ -1,4 +1,4 @@
-echo alias wait-multi '"wait;wait"' > render-levelshots.cfg
+echo alias wait-multi '"wait;wait;wait;wait"' > render-levelshots.cfg
 echo vid_unlock >> render-levelshots.cfg
 echo cl_screenshotname levelshots/%map% >> render-levelshots.cfg
 echo crosshair 0 >> render-levelshots.cfg
